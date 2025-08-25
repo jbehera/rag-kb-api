@@ -1,0 +1,68 @@
+# FastAPI and Web Framework
+fastapi
+uvicorn[standard] 
+python-multipart 
+
+# Database
+sqlalchemy 
+alembic 
+pymysql 
+asyncpg 
+aiomysql
+
+# Vector Database
+chromadb 
+
+# Machine Learning and Embeddings
+sentence-transformers 
+torch 
+transformers 
+numpy<2
+
+# Document Processing
+PyPDF2 
+python-docx 
+python-markdown 
+tiktoken
+markdown 
+
+# HTTP and API Client
+httpx 
+requests 
+
+# Authentication and Security
+python-jose[cryptography] 
+passlib[bcrypt] 
+python-bcrypt 
+
+# Environment and Configuration
+python-dotenv 
+pydantic 
+pydantic-settings 
+
+# Utilities
+aiofiles 
+loguru 
+rich 
+
+# UI
+gradio 
+
+# Testing
+pytest 
+pytest-asyncio 
+httpx 
+coverage 
+
+# Development
+black 
+flake8 
+mypy 
+pre-commit 
+
+# OpenAI (for GPT integration)
+openai 
+
+# Additional utilities
+tenacity   # For retry logic
+uuid  # For UUID generation
